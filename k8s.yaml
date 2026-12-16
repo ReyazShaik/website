@@ -17,7 +17,7 @@ spec:
         image: asia-south1-docker.pkg.dev/careful-chess-495403-e6/myrepo/app:latest
         ports:
         - containerPort: 80
-        # Make sure your app listens on 0.0.0.0 inside container
+        # Make sure your app listens on 0.0.0.0 inside container.
 
 ---
 apiVersion: v1
